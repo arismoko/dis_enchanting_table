@@ -1,3 +1,4 @@
+#![deny(unsafe_code)]
 //! Dis-Enchanting Table for Sunrise: the edges between the game (`mod_api`) and the model
 //! (`runtime.rs`). The block, its block entity, its menu and screen are declared here; what they do
 //! is in `table.rs`.
